@@ -1,0 +1,11 @@
+D:\C#\source\repos\RecipeBook\deploy\RecipeBook.Api.exe
+D:\C#\source\repos\RecipeBook\deploy\appsettings.Development.json
+D:\C#\source\repos\RecipeBook\deploy\appsettings.json
+D:\C#\source\repos\RecipeBook\deploy\RecipeBook.Api.dll
+D:\C#\source\repos\RecipeBook\deploy\RecipeBook.Api.deps.json
+D:\C#\source\repos\RecipeBook\deploy\RecipeBook.Api.runtimeconfig.json
+D:\C#\source\repos\RecipeBook\deploy\RecipeBook.Api.pdb
+D:\C#\source\repos\RecipeBook\deploy\Microsoft.AspNetCore.OpenApi.dll
+D:\C#\source\repos\RecipeBook\deploy\Microsoft.OpenApi.dll
+D:\C#\source\repos\RecipeBook\deploy\RecipeBook.ServiceLibrary.dll
+D:\C#\source\repos\RecipeBook\deploy\RecipeBook.ServiceLibrary.pdb

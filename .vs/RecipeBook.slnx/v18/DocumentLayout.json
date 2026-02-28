@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\source\\repos\\RecipeBook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|d:\\c#\\source\\repos\\recipebook\\src\\recipebook.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|solutionrelative:src\\recipebook.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|d:\\c#\\source\\repos\\recipebook\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|d:\\c#\\source\\repos\\recipebook\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|d:\\c#\\source\\repos\\recipebook\\src\\recipebook.api\\dockerfile.original||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|solutionrelative:src\\recipebook.api\\dockerfile.original||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|d:\\c#\\source\\repos\\recipebook\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|d:\\c#\\source\\repos\\recipebook\\src\\recipebook.api\\controllers\\recipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|solutionrelative:src\\recipebook.api\\controllers\\recipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61BE51E-B6DB-A786-3182-D923FD2A8F89}|src\\RecipeBook.ServiceLibrary\\RecipeBook.ServiceLibrary.csproj|d:\\c#\\source\\repos\\recipebook\\src\\recipebook.servicelibrary\\domains\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61BE51E-B6DB-A786-3182-D923FD2A8F89}|src\\RecipeBook.ServiceLibrary\\RecipeBook.ServiceLibrary.csproj|solutionrelative:src\\recipebook.servicelibrary\\domains\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61BE51E-B6DB-A786-3182-D923FD2A8F89}|src\\RecipeBook.ServiceLibrary\\RecipeBook.ServiceLibrary.csproj|d:\\c#\\source\\repos\\recipebook\\src\\recipebook.servicelibrary\\repositories\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61BE51E-B6DB-A786-3182-D923FD2A8F89}|src\\RecipeBook.ServiceLibrary\\RecipeBook.ServiceLibrary.csproj|solutionrelative:src\\recipebook.servicelibrary\\repositories\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|d:\\c#\\source\\repos\\recipebook\\src\\recipebook.api\\services\\filestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35548526-300D-7134-227D-C130ED827729}|src\\RecipeBook.Api\\RecipeBook.Api.csproj|solutionrelative:src\\recipebook.api\\services\\filestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 272,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\.dockerignore",
+              "RelativeDocumentMoniker": ".dockerignore",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\.dockerignore",
+              "RelativeToolTip": ".dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-04T08:01:17.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-04T07:37:44.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dockerfile.original",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Dockerfile.original",
+              "RelativeDocumentMoniker": "src\\RecipeBook.Api\\Dockerfile.original",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Dockerfile.original",
+              "RelativeToolTip": "src\\RecipeBook.Api\\Dockerfile.original",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-04T07:37:02.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\RecipeBook.Api\\Dockerfile",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Dockerfile",
+              "RelativeToolTip": "src\\RecipeBook.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-04T07:36:21.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "docker-compose",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-04T07:36:16.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecipeController.cs",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Controllers\\RecipeController.cs",
+              "RelativeDocumentMoniker": "src\\RecipeBook.Api\\Controllers\\RecipeController.cs",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Controllers\\RecipeController.cs",
+              "RelativeToolTip": "src\\RecipeBook.Api\\Controllers\\RecipeController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwJIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:50:36.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FileStorageService.cs",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Services\\FileStorageService.cs",
+              "RelativeDocumentMoniker": "src\\RecipeBook.Api\\Services\\FileStorageService.cs",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.Api\\Services\\FileStorageService.cs",
+              "RelativeToolTip": "src\\RecipeBook.Api\\Services\\FileStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:38:24.594Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 287,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RecipeRepository.cs",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.ServiceLibrary\\Repositories\\RecipeRepository.cs",
+              "RelativeDocumentMoniker": "src\\RecipeBook.ServiceLibrary\\Repositories\\RecipeRepository.cs",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.ServiceLibrary\\Repositories\\RecipeRepository.cs",
+              "RelativeToolTip": "src\\RecipeBook.ServiceLibrary\\Repositories\\RecipeRepository.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAUwGsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:49:25.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.ServiceLibrary\\Domains\\Recipe.cs",
+              "RelativeDocumentMoniker": "src\\RecipeBook.ServiceLibrary\\Domains\\Recipe.cs",
+              "ToolTip": "D:\\C#\\source\\repos\\RecipeBook\\src\\RecipeBook.ServiceLibrary\\Domains\\Recipe.cs",
+              "RelativeToolTip": "src\\RecipeBook.ServiceLibrary\\Domains\\Recipe.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T13:42:48.182Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

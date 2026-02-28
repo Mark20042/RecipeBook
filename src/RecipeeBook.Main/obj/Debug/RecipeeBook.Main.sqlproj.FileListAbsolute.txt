@@ -1,0 +1,6 @@
+D:\C#\source\repos\RecipeBook\src\RecipeeBook.Main\bin\Debug\RecipeeBook.Main.dacpac
+D:\C#\source\repos\RecipeBook\src\RecipeeBook.Main\bin\Debug\RecipeeBook.Main.dll
+D:\C#\source\repos\RecipeBook\src\RecipeeBook.Main\bin\Debug\RecipeeBook.Main.pdb
+D:\C#\source\repos\RecipeBook\src\RecipeeBook.Main\obj\Debug\RecipeeBook.Main.sqlproj.AssemblyReference.cache
+D:\C#\source\repos\RecipeBook\src\RecipeeBook.Main\obj\Debug\RecipeeBook.Main.dll
+D:\C#\source\repos\RecipeBook\src\RecipeeBook.Main\obj\Debug\RecipeeBook.Main.pdb

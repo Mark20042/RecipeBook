@@ -1,0 +1,38 @@
+services:
+  recipebook.api:
+    image: ${DOCKER_REGISTRY-}recipebookapi
+    build:
+      context: .
+      dockerfile: src/RecipeBook.Api/Dockerfile
+    ports:
+      - 5400:8080
+      - 5401:8081
+    depends_on:
+      - sqlserver
+
+  sqlserver:
+    restart: unless-stopped
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver
+    environment:
+      SA_PASSWORD: "P@ssword123"
+      ACCEPT_EULA: "Y"
+    volumes:
+      - "./data-mssql:/var/opt/mssql/data"
+    ports:
+      - 5050:1433
+
+  recipebook.client:
+    image: recipebook-client
+    build:
+      context: ./recipe-client
+      dockerfile: Dockerfile
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./recipe-client:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_URL=http://localhost:5400
+    depends_on:
+      - recipebook.api

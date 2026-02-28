@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/build/" />
+  <Folder Name="/src/">
+    <Project Path="src/RecipeBook.Api/RecipeBook.Api.csproj" />
+    <Project Path="src/RecipeBook.ServiceLibrary/RecipeBook.ServiceLibrary.csproj" />
+    <Project Path="src/RecipeeBook.Main/RecipeeBook.Main.sqlproj" Id="3ddd3a3f-bb73-4bbf-9277-3b7c64b33121">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RecipeBook.ServiceLibrary.Tests/RecipeBook.ServiceLibrary.Tests.csproj" Id="a0cf9759-45ad-43cf-ab70-fb848696c834" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
